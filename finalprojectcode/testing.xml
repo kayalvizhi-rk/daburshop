@@ -1,0 +1,8 @@
+
+<suite name="DaburShop Full Test Suite" verbose="1">
+    <test name="Footer and Checkout Tests">
+        <classes>
+            <class name="test.DaburTest" /> <!-- change to your actual test class name -->
+        </classes>
+    </test>
+</suite>

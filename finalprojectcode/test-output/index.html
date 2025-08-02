@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>
+    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 1 failed test</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Default_suite" class="navigator-link">
+              <span class="suite-name border-failed">Default suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Default_suite" class="navigator-link ">
+                    <span>C:\Users\LabsKraft\AppData\Local\Temp\2\testng-eclipse-480446835\testng-customsuite.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Default_suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Default_suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Default_suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Default_suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Default_suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Default_suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">24 methods, 1 failed,   23 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Default_suite" class="hide-methods failed suite-Default_suite"> (hide)</a> <!-- hide-methods failed suite-Default_suite -->
+                      <a href="#" panel-name="suite-Default_suite" class="show-methods failed suite-Default_suite"> (show)</a> <!-- show-methods failed suite-Default_suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Default_suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="test.DaburTest" class="method navigator-link" hash-for-method="tc25_cancelCheckoutAndReturnHome">tc25_cancelCheckoutAndReturnHome</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Default_suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Default_suite" class="hide-methods passed suite-Default_suite"> (hide)</a> <!-- hide-methods passed suite-Default_suite -->
+                      <a href="#" panel-name="suite-Default_suite" class="show-methods passed suite-Default_suite"> (show)</a> <!-- show-methods passed suite-Default_suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Default_suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="test.DaburTest" class="method navigator-link" hash-for-method="tc10_clickFirstProduct">tc10_clickFirstProduct</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="test.DaburTest" class="method navigator-link" hash-for-method="tc11_addToCartAndCloseDrawer">tc11_addToCartAndCloseDrawer</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="test.DaburTest" class="method navigator-link" hash-for-method="tc12_verifyAllTabsInProductDetail">tc12_verifyAllTabsInProductDetail</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="test.DaburTest" class="method navigator-link" hash-for-method="tc13_openCartFromIcon">tc13_openCartFromIcon</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="test.DaburTest" class="method navigator-link" hash-for-method="tc14_openCartFromIcon">tc14_openCartFromIcon</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="test.DaburTest" class="method navigator-link" hash-for-method="tc15_tryToClickMinusWhenQtyOne">tc15_tryToClickMinusWhenQtyOne</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="test.DaburTest" class="method navigator-link" hash-for-method="tc16_increaseQuantity">tc16_increaseQuantity</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="test.DaburTest" class="method navigator-link" hash-for-method="tc18_removeProductFromCart">tc18_removeProductFromCart</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="test.DaburTest" class="method navigator-link" hash-for-method="tc19_verifyPopularCategoryLinks">tc19_verifyPopularCategoryLinks</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="test.DaburTest" class="method navigator-link" hash-for-method="tc1_openDaburPage">tc1_openDaburPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="test.DaburTest" class="method navigator-link" hash-for-method="tc20_verifyStaticInfoPages">tc20_verifyStaticInfoPages</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="test.DaburTest" class="method navigator-link" hash-for-method="tc21_checkFooterScrollBehavior">tc21_checkFooterScrollBehavior</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="test.DaburTest" class="method navigator-link" hash-for-method="tc22_checkFooterEmailSupportPresence">tc22_checkFooterEmailSupportPresence</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="test.DaburTest" class="method navigator-link" hash-for-method="tc23_verifyCheckoutButtonVisibleAndClickable">tc23_verifyCheckoutButtonVisibleAndClickable</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="test.DaburTest" class="method navigator-link" hash-for-method="tc24_verifyGokwikPopupDisplayed">tc24_verifyGokwikPopupDisplayed</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="test.DaburTest" class="method navigator-link" hash-for-method="tc2_trackOrderAndReturnHome">tc2_trackOrderAndReturnHome</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="test.DaburTest" class="method navigator-link" hash-for-method="tc3_accountIconAndBack">tc3_accountIconAndBack</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="test.DaburTest" class="method navigator-link" hash-for-method="tc4_openCartAndCloseDrawer">tc4_openCartAndCloseDrawer</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="test.DaburTest" class="method navigator-link" hash-for-method="tc5_menuNavigationClickEach">tc5_menuNavigationClickEach</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="test.DaburTest" class="method navigator-link" hash-for-method="tc6_searchFunctionalityTest">tc6_searchFunctionalityTest</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="test.DaburTest" class="method navigator-link" hash-for-method="tc7_verifyOnProductPage">tc7_verifyOnProductPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="test.DaburTest" class="method navigator-link" hash-for-method="tc8_clickCategoryFilterCheckbox">tc8_clickCategoryFilterCheckbox</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="test.DaburTest" class="method navigator-link" hash-for-method="tc8_sortByPriceLowToHigh">tc8_sortByPriceLowToHigh</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Default_suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Default_suite" class="panel Default_suite">
+          <div class="suite-Default_suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">test.DaburTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc25_cancelCheckoutAndReturnHome">
+                  </a> <!-- tc25_cancelCheckoutAndReturnHome -->
+                  <span class="method-name">tc25_cancelCheckoutAndReturnHome</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.id: pincode-input (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.34.0&apos;, revision: &apos;707dcb4246*&apos;
+System info: os.name: &apos;Windows Server 2025&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\LABSKR~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55643}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55643/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: dc00fbaa97d9fb05c110da1e59bd292a
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at test.DaburTest.tc25_cancelCheckoutAndReturnHome(DaburTest.java:333)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+	at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+	at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+	at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+	at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+	at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+	at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+	at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:794)
+	at org.testng.TestRunner.run(TestRunner.java:596)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:377)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:371)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:332)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:276)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:53)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:96)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1212)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1134)
+	at org.testng.TestNG.runSuites(TestNG.java:1063)
+	at org.testng.TestNG.run(TestNG.java:1031)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Default_suite-class-failed -->
+          <div class="suite-Default_suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">test.DaburTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc10_clickFirstProduct">
+                  </a> <!-- tc10_clickFirstProduct -->
+                  <span class="method-name">tc10_clickFirstProduct</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc11_addToCartAndCloseDrawer">
+                  </a> <!-- tc11_addToCartAndCloseDrawer -->
+                  <span class="method-name">tc11_addToCartAndCloseDrawer</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc12_verifyAllTabsInProductDetail">
+                  </a> <!-- tc12_verifyAllTabsInProductDetail -->
+                  <span class="method-name">tc12_verifyAllTabsInProductDetail</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc13_openCartFromIcon">
+                  </a> <!-- tc13_openCartFromIcon -->
+                  <span class="method-name">tc13_openCartFromIcon</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc14_openCartFromIcon">
+                  </a> <!-- tc14_openCartFromIcon -->
+                  <span class="method-name">tc14_openCartFromIcon</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc15_tryToClickMinusWhenQtyOne">
+                  </a> <!-- tc15_tryToClickMinusWhenQtyOne -->
+                  <span class="method-name">tc15_tryToClickMinusWhenQtyOne</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc16_increaseQuantity">
+                  </a> <!-- tc16_increaseQuantity -->
+                  <span class="method-name">tc16_increaseQuantity</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc18_removeProductFromCart">
+                  </a> <!-- tc18_removeProductFromCart -->
+                  <span class="method-name">tc18_removeProductFromCart</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc19_verifyPopularCategoryLinks">
+                  </a> <!-- tc19_verifyPopularCategoryLinks -->
+                  <span class="method-name">tc19_verifyPopularCategoryLinks</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc1_openDaburPage">
+                  </a> <!-- tc1_openDaburPage -->
+                  <span class="method-name">tc1_openDaburPage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc20_verifyStaticInfoPages">
+                  </a> <!-- tc20_verifyStaticInfoPages -->
+                  <span class="method-name">tc20_verifyStaticInfoPages</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc21_checkFooterScrollBehavior">
+                  </a> <!-- tc21_checkFooterScrollBehavior -->
+                  <span class="method-name">tc21_checkFooterScrollBehavior</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc22_checkFooterEmailSupportPresence">
+                  </a> <!-- tc22_checkFooterEmailSupportPresence -->
+                  <span class="method-name">tc22_checkFooterEmailSupportPresence</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc23_verifyCheckoutButtonVisibleAndClickable">
+                  </a> <!-- tc23_verifyCheckoutButtonVisibleAndClickable -->
+                  <span class="method-name">tc23_verifyCheckoutButtonVisibleAndClickable</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc24_verifyGokwikPopupDisplayed">
+                  </a> <!-- tc24_verifyGokwikPopupDisplayed -->
+                  <span class="method-name">tc24_verifyGokwikPopupDisplayed</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc2_trackOrderAndReturnHome">
+                  </a> <!-- tc2_trackOrderAndReturnHome -->
+                  <span class="method-name">tc2_trackOrderAndReturnHome</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc3_accountIconAndBack">
+                  </a> <!-- tc3_accountIconAndBack -->
+                  <span class="method-name">tc3_accountIconAndBack</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc4_openCartAndCloseDrawer">
+                  </a> <!-- tc4_openCartAndCloseDrawer -->
+                  <span class="method-name">tc4_openCartAndCloseDrawer</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc5_menuNavigationClickEach">
+                  </a> <!-- tc5_menuNavigationClickEach -->
+                  <span class="method-name">tc5_menuNavigationClickEach</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc6_searchFunctionalityTest">
+                  </a> <!-- tc6_searchFunctionalityTest -->
+                  <span class="method-name">tc6_searchFunctionalityTest</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc7_verifyOnProductPage">
+                  </a> <!-- tc7_verifyOnProductPage -->
+                  <span class="method-name">tc7_verifyOnProductPage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc8_clickCategoryFilterCheckbox">
+                  </a> <!-- tc8_clickCategoryFilterCheckbox -->
+                  <span class="method-name">tc8_clickCategoryFilterCheckbox</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc8_sortByPriceLowToHigh">
+                  </a> <!-- tc8_sortByPriceLowToHigh -->
+                  <span class="method-name">tc8_sortByPriceLowToHigh</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Default_suite-class-passed -->
+        </div> <!-- panel Default_suite -->
+        <div panel-name="test-xml-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\LabsKraft\AppData\Local\Temp\2\testng-eclipse-480446835\testng-customsuite.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Default suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Default test&quot; verbose=&quot;2&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;test.DaburTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Default test --&gt;
+&lt;/suite&gt; &lt;!-- Default suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Default suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Default test (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Default suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Default suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Default_suite');
+function tableData_Default_suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(24);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'tc5_menuNavigationClickEach')
+data.setCell(0, 2, 'test.DaburTest')
+data.setCell(0, 3, 171740);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'tc19_verifyPopularCategoryLinks')
+data.setCell(1, 2, 'test.DaburTest')
+data.setCell(1, 3, 23728);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'tc8_sortByPriceLowToHigh')
+data.setCell(2, 2, 'test.DaburTest')
+data.setCell(2, 3, 21911);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'tc25_cancelCheckoutAndReturnHome')
+data.setCell(3, 2, 'test.DaburTest')
+data.setCell(3, 3, 19505);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'tc6_searchFunctionalityTest')
+data.setCell(4, 2, 'test.DaburTest')
+data.setCell(4, 3, 17153);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'tc20_verifyStaticInfoPages')
+data.setCell(5, 2, 'test.DaburTest')
+data.setCell(5, 3, 15069);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'tc10_clickFirstProduct')
+data.setCell(6, 2, 'test.DaburTest')
+data.setCell(6, 3, 12886);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'tc4_openCartAndCloseDrawer')
+data.setCell(7, 2, 'test.DaburTest')
+data.setCell(7, 3, 12232);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'tc2_trackOrderAndReturnHome')
+data.setCell(8, 2, 'test.DaburTest')
+data.setCell(8, 3, 11240);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'tc3_accountIconAndBack')
+data.setCell(9, 2, 'test.DaburTest')
+data.setCell(9, 3, 10525);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'tc12_verifyAllTabsInProductDetail')
+data.setCell(10, 2, 'test.DaburTest')
+data.setCell(10, 3, 8277);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'tc13_openCartFromIcon')
+data.setCell(11, 2, 'test.DaburTest')
+data.setCell(11, 3, 5925);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'tc16_increaseQuantity')
+data.setCell(12, 2, 'test.DaburTest')
+data.setCell(12, 3, 4187);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'tc18_removeProductFromCart')
+data.setCell(13, 2, 'test.DaburTest')
+data.setCell(13, 3, 2130);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'tc23_verifyCheckoutButtonVisibleAndClickable')
+data.setCell(14, 2, 'test.DaburTest')
+data.setCell(14, 3, 1677);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'tc15_tryToClickMinusWhenQtyOne')
+data.setCell(15, 2, 'test.DaburTest')
+data.setCell(15, 3, 1614);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'tc24_verifyGokwikPopupDisplayed')
+data.setCell(16, 2, 'test.DaburTest')
+data.setCell(16, 3, 1296);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'tc8_clickCategoryFilterCheckbox')
+data.setCell(17, 2, 'test.DaburTest')
+data.setCell(17, 3, 1048);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'tc14_openCartFromIcon')
+data.setCell(18, 2, 'test.DaburTest')
+data.setCell(18, 3, 1023);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'tc1_openDaburPage')
+data.setCell(19, 2, 'test.DaburTest')
+data.setCell(19, 3, 112);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'tc11_addToCartAndCloseDrawer')
+data.setCell(20, 2, 'test.DaburTest')
+data.setCell(20, 3, 82);
+data.setCell(21, 0, 21)
+data.setCell(21, 1, 'tc21_checkFooterScrollBehavior')
+data.setCell(21, 2, 'test.DaburTest')
+data.setCell(21, 3, 51);
+data.setCell(22, 0, 22)
+data.setCell(22, 1, 'tc22_checkFooterEmailSupportPresence')
+data.setCell(22, 2, 'test.DaburTest')
+data.setCell(22, 3, 33);
+data.setCell(23, 0, 23)
+data.setCell(23, 1, 'tc7_verifyOnProductPage')
+data.setCell(23, 2, 'test.DaburTest')
+data.setCell(23, 3, 32);
+window.suiteTableData['Default_suite']= { tableData: data, tableDiv: 'times-div-Default_suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 5 minutes</span>
+              <div id="times-div-Default_suite">
+              </div> <!-- times-div-Default_suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Default suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Default_suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">test.DaburTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">tc1_openDaburPage</span>
+                <span class="method-start">49744 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc2_trackOrderAndReturnHome</span>
+                <span class="method-start">49901 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc3_accountIconAndBack</span>
+                <span class="method-start">61156 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc4_openCartAndCloseDrawer</span>
+                <span class="method-start">71692 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc5_menuNavigationClickEach</span>
+                <span class="method-start">83933 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc6_searchFunctionalityTest</span>
+                <span class="method-start">255839 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc7_verifyOnProductPage</span>
+                <span class="method-start">273006 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc8_sortByPriceLowToHigh</span>
+                <span class="method-start">273099 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc8_clickCategoryFilterCheckbox</span>
+                <span class="method-start">295016 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc10_clickFirstProduct</span>
+                <span class="method-start">296081 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc11_addToCartAndCloseDrawer</span>
+                <span class="method-start">308987 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc12_verifyAllTabsInProductDetail</span>
+                <span class="method-start">309091 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc13_openCartFromIcon</span>
+                <span class="method-start">317373 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc14_openCartFromIcon</span>
+                <span class="method-start">323304 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc15_tryToClickMinusWhenQtyOne</span>
+                <span class="method-start">324331 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc16_increaseQuantity</span>
+                <span class="method-start">325951 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc18_removeProductFromCart</span>
+                <span class="method-start">330141 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc19_verifyPopularCategoryLinks</span>
+                <span class="method-start">332274 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc20_verifyStaticInfoPages</span>
+                <span class="method-start">356015 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc21_checkFooterScrollBehavior</span>
+                <span class="method-start">371087 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc22_checkFooterEmailSupportPresence</span>
+                <span class="method-start">371143 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc23_verifyCheckoutButtonVisibleAndClickable</span>
+                <span class="method-start">371182 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc24_verifyGokwikPopupDisplayed</span>
+                <span class="method-start">372865 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">tc25_cancelCheckoutAndReturnHome</span>
+                <span class="method-start">374162 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">393676 ms</span>
+              </div> <!-- configuration-class after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

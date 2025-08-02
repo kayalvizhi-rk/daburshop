@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="24" passed="23" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-02T06:23:59 UTC" name="Default suite" finished-at="2025-08-02T06:30:33 UTC" duration-ms="394276">
+    <groups>
+    </groups>
+    <test started-at="2025-08-02T06:23:59 UTC" name="Default test" finished-at="2025-08-02T06:30:33 UTC" duration-ms="394276">
+      <class name="test.DaburTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:test.DaburTest@59fd97a8]" started-at="2025-08-02T06:23:59 UTC" name="setUp" finished-at="2025-08-02T06:24:49 UTC" duration-ms="49716" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="tc1_openDaburPage()[pri:1, instance:test.DaburTest@59fd97a8]" started-at="2025-08-02T06:24:49 UTC" name="tc1_openDaburPage" finished-at="2025-08-02T06:24:49 UTC" duration-ms="112" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc1_openDaburPage -->
+        <test-method signature="tc2_trackOrderAndReturnHome()[pri:2, instance:test.DaburTest@59fd97a8]" started-at="2025-08-02T06:24:49 UTC" name="tc2_trackOrderAndReturnHome" finished-at="2025-08-02T06:25:00 UTC" duration-ms="11240" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc2_trackOrderAndReturnHome -->
+        <test-method signature="tc3_accountIconAndBack()[pri:3, instance:test.DaburTest@59fd97a8]" started-at="2025-08-02T06:25:00 UTC" name="tc3_accountIconAndBack" finished-at="2025-08-02T06:25:11 UTC" duration-ms="10525" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc3_accountIconAndBack -->
+        <test-method signature="tc4_openCartAndCloseDrawer()[pri:4, instance:test.DaburTest@59fd97a8]" started-at="2025-08-02T06:25:11 UTC" name="tc4_openCartAndCloseDrawer" finished-at="2025-08-02T06:25:23 UTC" duration-ms="12232" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc4_openCartAndCloseDrawer -->
+        <test-method signature="tc5_menuNavigationClickEach()[pri:5, instance:test.DaburTest@59fd97a8]" started-at="2025-08-02T06:25:23 UTC" name="tc5_menuNavigationClickEach" finished-at="2025-08-02T06:28:15 UTC" duration-ms="171740" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc5_menuNavigationClickEach -->
+        <test-method signature="tc6_searchFunctionalityTest()[pri:6, instance:test.DaburTest@59fd97a8]" started-at="2025-08-02T06:28:15 UTC" name="tc6_searchFunctionalityTest" finished-at="2025-08-02T06:28:32 UTC" duration-ms="17153" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc6_searchFunctionalityTest -->
+        <test-method signature="tc7_verifyOnProductPage()[pri:7, instance:test.DaburTest@59fd97a8]" started-at="2025-08-02T06:28:32 UTC" name="tc7_verifyOnProductPage" finished-at="2025-08-02T06:28:32 UTC" duration-ms="32" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc7_verifyOnProductPage -->
+        <test-method signature="tc8_sortByPriceLowToHigh()[pri:8, instance:test.DaburTest@59fd97a8]" started-at="2025-08-02T06:28:32 UTC" name="tc8_sortByPriceLowToHigh" finished-at="2025-08-02T06:28:54 UTC" duration-ms="21911" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc8_sortByPriceLowToHigh -->
+        <test-method signature="tc8_clickCategoryFilterCheckbox()[pri:9, instance:test.DaburTest@59fd97a8]" started-at="2025-08-02T06:28:54 UTC" name="tc8_clickCategoryFilterCheckbox" finished-at="2025-08-02T06:28:55 UTC" duration-ms="1048" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc8_clickCategoryFilterCheckbox -->
+        <test-method signature="tc10_clickFirstProduct()[pri:10, instance:test.DaburTest@59fd97a8]" started-at="2025-08-02T06:28:55 UTC" name="tc10_clickFirstProduct" finished-at="2025-08-02T06:29:08 UTC" duration-ms="12886" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc10_clickFirstProduct -->
+        <test-method signature="tc11_addToCartAndCloseDrawer()[pri:11, instance:test.DaburTest@59fd97a8]" started-at="2025-08-02T06:29:08 UTC" name="tc11_addToCartAndCloseDrawer" finished-at="2025-08-02T06:29:08 UTC" duration-ms="82" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc11_addToCartAndCloseDrawer -->
+        <test-method signature="tc12_verifyAllTabsInProductDetail()[pri:12, instance:test.DaburTest@59fd97a8]" started-at="2025-08-02T06:29:08 UTC" name="tc12_verifyAllTabsInProductDetail" finished-at="2025-08-02T06:29:16 UTC" duration-ms="8277" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc12_verifyAllTabsInProductDetail -->
+        <test-method signature="tc13_openCartFromIcon()[pri:13, instance:test.DaburTest@59fd97a8]" started-at="2025-08-02T06:29:16 UTC" name="tc13_openCartFromIcon" finished-at="2025-08-02T06:29:22 UTC" duration-ms="5925" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc13_openCartFromIcon -->
+        <test-method signature="tc14_openCartFromIcon()[pri:14, instance:test.DaburTest@59fd97a8]" started-at="2025-08-02T06:29:22 UTC" name="tc14_openCartFromIcon" finished-at="2025-08-02T06:29:23 UTC" duration-ms="1023" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc14_openCartFromIcon -->
+        <test-method signature="tc15_tryToClickMinusWhenQtyOne()[pri:15, instance:test.DaburTest@59fd97a8]" started-at="2025-08-02T06:29:23 UTC" name="tc15_tryToClickMinusWhenQtyOne" finished-at="2025-08-02T06:29:25 UTC" duration-ms="1614" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc15_tryToClickMinusWhenQtyOne -->
+        <test-method signature="tc16_increaseQuantity()[pri:16, instance:test.DaburTest@59fd97a8]" started-at="2025-08-02T06:29:25 UTC" name="tc16_increaseQuantity" finished-at="2025-08-02T06:29:29 UTC" duration-ms="4187" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc16_increaseQuantity -->
+        <test-method signature="tc18_removeProductFromCart()[pri:18, instance:test.DaburTest@59fd97a8]" started-at="2025-08-02T06:29:29 UTC" name="tc18_removeProductFromCart" finished-at="2025-08-02T06:29:31 UTC" duration-ms="2130" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc18_removeProductFromCart -->
+        <test-method signature="tc19_verifyPopularCategoryLinks()[pri:19, instance:test.DaburTest@59fd97a8]" started-at="2025-08-02T06:29:31 UTC" name="tc19_verifyPopularCategoryLinks" finished-at="2025-08-02T06:29:55 UTC" duration-ms="23728" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc19_verifyPopularCategoryLinks -->
+        <test-method signature="tc20_verifyStaticInfoPages()[pri:20, instance:test.DaburTest@59fd97a8]" started-at="2025-08-02T06:29:55 UTC" name="tc20_verifyStaticInfoPages" finished-at="2025-08-02T06:30:10 UTC" duration-ms="15069" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc20_verifyStaticInfoPages -->
+        <test-method signature="tc21_checkFooterScrollBehavior()[pri:21, instance:test.DaburTest@59fd97a8]" started-at="2025-08-02T06:30:10 UTC" name="tc21_checkFooterScrollBehavior" finished-at="2025-08-02T06:30:10 UTC" duration-ms="51" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc21_checkFooterScrollBehavior -->
+        <test-method signature="tc22_checkFooterEmailSupportPresence()[pri:22, instance:test.DaburTest@59fd97a8]" started-at="2025-08-02T06:30:10 UTC" name="tc22_checkFooterEmailSupportPresence" finished-at="2025-08-02T06:30:10 UTC" duration-ms="33" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc22_checkFooterEmailSupportPresence -->
+        <test-method signature="tc23_verifyCheckoutButtonVisibleAndClickable()[pri:23, instance:test.DaburTest@59fd97a8]" started-at="2025-08-02T06:30:10 UTC" name="tc23_verifyCheckoutButtonVisibleAndClickable" finished-at="2025-08-02T06:30:12 UTC" duration-ms="1677" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc23_verifyCheckoutButtonVisibleAndClickable -->
+        <test-method signature="tc24_verifyGokwikPopupDisplayed()[pri:24, instance:test.DaburTest@59fd97a8]" started-at="2025-08-02T06:30:12 UTC" name="tc24_verifyGokwikPopupDisplayed" finished-at="2025-08-02T06:30:13 UTC" duration-ms="1296" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc24_verifyGokwikPopupDisplayed -->
+        <test-method signature="tc25_cancelCheckoutAndReturnHome()[pri:25, instance:test.DaburTest@59fd97a8]" started-at="2025-08-02T06:30:13 UTC" name="tc25_cancelCheckoutAndReturnHome" finished-at="2025-08-02T06:30:33 UTC" duration-ms="19505" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of element located by By.id: pincode-input (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Windows Server 2025', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\LABSKR~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55643}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55643/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: dc00fbaa97d9fb05c110da1e59bd292a]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.id: pincode-input (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.34.0', revision: '707dcb4246*'
+System info: os.name: 'Windows Server 2025', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.184, chrome: {chromedriverVersion: 138.0.7204.183 (e90faf484dd..., userDataDir: C:\Users\LABSKR~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55643}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55643/devtoo..., se:cdpVersion: 138.0.7204.184, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: dc00fbaa97d9fb05c110da1e59bd292a
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+at test.DaburTest.tc25_cancelCheckoutAndReturnHome(DaburTest.java:333)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
+at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
+at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
+at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
+at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
+at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:794)
+at org.testng.TestRunner.run(TestRunner.java:596)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:377)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:371)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:332)
+at org.testng.SuiteRunner.run(SuiteRunner.java:276)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:53)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:96)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1212)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1134)
+at org.testng.TestNG.runSuites(TestNG.java:1063)
+at org.testng.TestNG.run(TestNG.java:1031)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc25_cancelCheckoutAndReturnHome -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:test.DaburTest@59fd97a8]" started-at="2025-08-02T06:30:33 UTC" name="tearDown" finished-at="2025-08-02T06:30:33 UTC" duration-ms="559" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- test.DaburTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

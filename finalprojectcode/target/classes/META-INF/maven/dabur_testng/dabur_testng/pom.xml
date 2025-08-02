@@ -1,0 +1,56 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>dabur_testng</groupId>
+  <artifactId>dabur_testng</artifactId>
+  <version>0.0.1-SNAPSHOT</version>
+    <dependencies>
+<!-- Selenium Java client -->
+    <dependency>
+      <groupId>org.seleniumhq.selenium</groupId>
+      <artifactId>selenium-java</artifactId>
+      <version>4.34.0</version> <!-- latest confirmed release as of June 29 2025 :contentReference[oaicite:2]{index=2} -->
+    </dependency>
+
+    <!-- TestNG framework -->
+    <dependency>
+      <groupId>org.testng</groupId>
+      <artifactId>testng</artifactId>
+      <version>7.9.0</version> <!-- latest stable version (suitable for JDK‑11 or newer) :contentReference[oaicite:3]{index=3} -->
+      <scope>test</scope>
+    </dependency>
+
+    <!-- WebDriverManager tool -->
+    <dependency>
+      <groupId>io.github.bonigarcia</groupId>
+      <artifactId>webdrivermanager</artifactId>
+      <version>5.7.0</version> <!-- still current per public metadata, check Central if you want newer :contentReference[oaicite:4]{index=4} -->
+    </dependency>
+    <!-- Apache POI (for Excel reading) -->
+    <dependency>
+        <groupId>org.apache.poi</groupId>
+        <artifactId>poi</artifactId>
+        <version>5.2.4</version>
+    </dependency>
+    <dependency>
+        <groupId>org.apache.poi</groupId>
+        <artifactId>poi-ooxml</artifactId>
+        <version>5.2.4</version>
+    </dependency>
+  </dependencies>
+
+  <build>
+    <plugins>
+      <!-- Surefire plugin for running TestNG tests -->
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-surefire-plugin</artifactId>
+        <version>3.1.2</version> <!-- recommended minimum for TestNG support :contentReference[oaicite:5]{index=5} -->
+        <configuration>
+          <suiteXmlFiles>
+            <suiteXmlFile>testng.xml</suiteXmlFile>
+          </suiteXmlFiles>
+        </configuration>
+      </plugin>
+    </plugins>
+  </build>
+</project>
